@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodTunes - Find Your Perfect Song</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                <h1>Mood Changer</h1>
+            </div>
+            <p class="tagline">Tell us how you feel, and we'll find the perfect song to match your mood</p>
+        </header>
+
+        <section class="mood-selector">
+            <h2 class="mood-title">How are you feeling right now?</h2>
+            <div class="mood-grid">
+                <div class="mood-card happy" data-mood="happy">
+                    <div class="mood-icon"><i class="fas fa-laugh-beam"></i></div>
+                    <div class="mood-name">Happy</div>
+                </div>
+                <div class="mood-card sad" data-mood="sad">
+                    <div class="mood-icon"><i class="fas fa-sad-tear"></i></div>
+                    <div class="mood-name">Sad</div>
+                </div>
+                <div class="mood-card energetic" data-mood="energetic">
+                    <div class="mood-icon"><i class="fas fa-bolt"></i></div>
+                    <div class="mood-name">Energetic</div>
+                </div>
+                <div class="mood-card calm" data-mood="calm">
+                    <div class="mood-icon"><i class="fas fa-spa"></i></div>
+                    <div class="mood-name">Calm</div>
+                </div>
+                <div class="mood-card focused" data-mood="focused">
+                    <div class="mood-icon"><i class="fas fa-brain"></i></div>
+                    <div class="mood-name">Focused</div>
+                </div>
+                <div class="mood-card romantic" data-mood="romantic">
+                    <div class="mood-icon"><i class="fas fa-heart"></i></div>
+                    <div class="mood-name">Romantic</div>
+                </div>
+            </div>
+            <button class="find-button" id="findButton" disabled>
+                <i class="fas fa-search"></i> Find My Song
+            </button>
+        </section>
+
+        <section class="results" id="results" style="display: none;">
+            <h2 class="results-title">Perfect Songs For Your Mood</h2>
+            <div class="songs-container" id="songsContainer">
+                <!-- Songs will be dynamically inserted here -->
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>Powered by</p>
+            <i class="fab fa-spotify spotify-logo"></i>
+            <p>Sural API</p>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
